@@ -10,24 +10,11 @@ jobs:
     runs-on: ubuntu-latest
 
     permissions:
-      contents: write
+      contents: read
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate SVG files
-        run: |
-          mkdir -p profile
-          curl -fsSL "https://github-readme-stats.vercel.app/api?username=abraralgibran-jpg&show_icons=true&theme=github_dark&hide_border=true" -o profile/stats.svg
-          curl -fsSL "https://github-readme-stats.vercel.app/api/top-langs/?username=abraralgibran-jpg&layout=compact&langs_count=6&theme=github_dark&hide_border=true" -o profile/top-langs.svg
-          ls -lh profile/
-          head -n 5 profile/stats.svg
-
-      - name: Commit SVG Files
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg profile/top-langs.svg
-          git diff --staged --quiet || git commit -m "Generate GitHub statistics"
-          git push 
+      - name: Verify README exists
+        run: ls -la README.md 
