@@ -97,13 +97,10 @@ Open-source Android screen recorder.
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="100%" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=abraralgibran-jpg&show_icons=true&theme=github_dark&hide_border=true" width="49%" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abraralgibran-jpg&layout=compact&langs_count=6&theme=github_dark&hide_border=true" width="49%" alt="Top Languages"/>
 
-<br/>
-
-<img src="./profile/top-langs.svg" width="100%" alt="Top Languages"/>
-
-</div>
+</div> 
 
 ---
 
