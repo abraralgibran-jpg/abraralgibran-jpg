@@ -54,8 +54,5 @@ abraralgibran-jpg@github:~$ ./whoami --profile
 ## `04 / PORTFOLIO`
 
 <p align="center">
-  <a href="iban-portofolio.my.id"><img src="https://img.shields.io/badge/PORTFOLIO-porto.domainmu.com-f59e0b?style=for-the-badge" alt="Portfolio"></a><br>
-  <sub>Lihat karya web dan aplikasiku di sini.</sub>
-</p>
-
----
+  <a href="https://iban-portofolio.my.id">🔗 Lihat portofolioku</a>
+</p> 
