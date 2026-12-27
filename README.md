@@ -1,134 +1,58 @@
-<div align="center">
+<img src="./banner.svg" width="100%" alt="Banner profil">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=140&section=header&text=IBZ.DEV&fontSize=48&fontColor=ffffff&fontAlignY=48&desc=Personal%20Developer%20Profile&descSize=13&descAlignY=75" width="100%" alt="IBZ.DEV"/>
+<p align="center"><img src="./typing.svg" alt="whoami"></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=450&lines=Young+Developer;Web+%26+Android+Development;Learning+%2F+Building+%2F+Creating" alt="Typing"/>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-abraralgibran--jpg-181717?style=flat-square&logo=github)](https://github.com/abraralgibran-jpg)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-30363d?style=flat-square&logo=googlechrome&logoColor=white)](https://iban-portofolio.my.id)
-
-</div>
+<p align="center"><code>AI ANALYSIS × INTELLIGENCE × CODE</code><br>
+<sub>saya adalah developer dari spinsa koding club yang sedang berlajar tentang teknologi.</sub></p>
 
 ---
 
-## 01 / ABOUT ME
+## `01 / TECH STACK`
 
-```bash
-iban@ibz-dev:~$ whoami
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,html,css,py" alt="Tech stack">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/MIT_App_Inventor-ANDROID-a4c639?style=for-the-badge&logo=android&logoColor=white&labelColor=555" alt="MIT App Inventor">
+</p>
 
-Name       : M. Abrar Algibran
-Nickname   : Iban
-Location   : Indonesia
-Community  : Spinsa Coding Club
-Role       : Young Developer
-Focus      : Web & Android Development
+--- 
+---
 
-> Learning technology, building projects,
-  and turning ideas into reality.
+## `02 / AI COMMAND DECK`
+
+> ### Favourite Daily AI Agent: `gemini`
+>
+> `mode: daily_driver` · `role: ai_analysis` · `status: ACTIVE`
+
+<img src="./deck.svg" width="100%" alt="AI command deck">
+
+| Category | AI Model | Primary Role |
+|---|---|---|
+| **Daily Favorite** | **grok** | Alur kerja harian |
+| **Design & UI** | **chat gpt** | Desain antarmuka |
+| **Research** | **gemini** | Riset |
+| **Problem Solving** | **claude** | Coding dan debugging |
+
+---
+
+## `03 / ABOUT ME`
+
+```console
+abaralgibran@github:~$ ./abraralgibran-jpg --profile
+> name       : m.Abrar algibran
+> location   : aceh
+> portfolio  : iban-portofolio.my.id
+> socials    : LinkedIn (m-abrar-algibran(iban)) tiktok(@iban_dev) 
+> stack      : C, Python, JavaScript, PHP, MySQL
 ```
 
 ---
 
-## 02 / TECH STACK
+## `04 / DEPLOYED NODES`
 
-<div align="center">
-
-**Languages & Technologies**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java" alt="Languages"/>
-
-<br/>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=github,vscode,git" alt="Tools"/>
-
-</div>
-
----
-
-## 03 / FEATURED PROJECTS
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### Tabung Yuk
-
-Savings application with a calendar-based concept.
-
-`ANDROID`
-
-</td>
-<td width="33%" valign="top">
-
-### Sandiku
-
-Password application project.
-
-`ANDROID`
-
-</td>
-<td width="33%" valign="top">
-
-### Rekam Layar
-
-Open-source Android screen recorder.
-
-[View Repository →](https://github.com/abraralgibran-jpg/Aplikasi-rekam-layar)
-
-`OPEN SOURCE`
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-30363d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iban-portofolio.my.id)
-
-</div>
-
----
-
-## 05 / CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-act-graph.rodriaum.com/graph?username=abraralgibran-jpg&theme=github-compact&hide_border=true" width="100%" alt="Contribution Activity"/>
-
-</div>
-
----
-
-## 06 / CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/abraralgibran-jpg/abraralgibran-jpg/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-## 07 / CONNECT WITH ME
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abraralgibran-jpg)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-30363d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iban-portofolio.my.id)
-
-</div>
-
----
-
-<div align="center">
-
-**BUILD. LEARN. CREATE.**
-
-<sub>Designed & maintained by IBZ.DEV</sub>
-
-</div> 
+<p align="center">
+  <a href="https://porto.domainmu.com"><img src="https://img.shields.io/badge/PORTFOLIO-porto.domainmu.com-f59e0b?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://proyek1.com"><img src="https://img.shields.io/badge/PROJECT-proyek1.com-14b8a6?style=for-the-badge" alt="Proyek 1"></a>
+  <a href="https://proyek2.com"><img src="https://img.shields.io/badge/PROJECT-proyek2.com-d97706?style=for-the-badge" alt="Proyek 2"></a>
+</p> 
