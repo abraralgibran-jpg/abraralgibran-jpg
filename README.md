@@ -43,7 +43,7 @@ abraralgibran-jpg@github:~$ ./whoami --profile
 > location   : aceh
 > portfolio  : iban-portofolio.my.id
 > socials    : LinkedIn (m-abrar-algibran) · tiktok  (@iban_dev)
-> focus      : Fokus 1, Fokus 2
+> focus      : mit app 
 > stack      : JavaScript, HTML, CSS, Python, MIT App Inventor
 > ai_deck    : Claude [Utama] | Gemini [Harian] | ChatGPT [Desain]
 > community  : spinsa coding club | anak programmer indonesia 
