@@ -54,5 +54,5 @@ abraralgibran-jpg@github:~$ ./whoami --profile
 ## `04 / PORTFOLIO`
 
 <p align="center">
-  <a href="https://LINK_PORTOFOLIO"><img src="./portfolio.svg" width="100%" alt="Portofolio"></a>
+  <a href="https://iban-portofolio.my.id"><img src="./portfolio.svg" width="100%" alt="Portofolio"></a>
 </p> 
