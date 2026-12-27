@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120" font-family="ui-monospace,Menlo,Consolas,monospace">
+<rect width="800" height="120" rx="10" fill="#07110f"/>
+<rect x="12" y="14" width="248" height="92" rx="8" fill="none" stroke="#f5b301"/>
+<text x="24" y="34" fill="#f5b301" font-size="11">● AI UTAMA</text>
+<text x="24" y="62" fill="#e8f0ec" font-size="20" font-weight="bold">Claude</text>
+<text x="24" y="79" fill="#6b8a80" font-size="12">Andalan utama</text>
+<rect x="24" y="90" width="224" height="4" rx="2" fill="#12302a"/>
+<rect x="24" y="90" width="200" height="4" rx="2" fill="#f5b301"/>
+<path d="M260 60H276" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="276" y="14" width="248" height="92" rx="8" fill="none" stroke="#2dd4bf"/>
+<text x="288" y="34" fill="#2dd4bf" font-size="11">● AI HARIAN</text>
+<text x="288" y="62" fill="#e8f0ec" font-size="20" font-weight="bold">Gemini</text>
+<text x="288" y="79" fill="#6b8a80" font-size="12">Sehari-hari</text>
+<rect x="288" y="90" width="224" height="4" rx="2" fill="#12302a"/>
+<rect x="288" y="90" width="180" height="4" rx="2" fill="#2dd4bf"/>
+<path d="M524 60H540" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="540" y="14" width="248" height="92" rx="8" fill="none" stroke="#a78bfa"/>
+<text x="552" y="34" fill="#a78bfa" font-size="11">● AI DESAIN</text>
+<text x="552" y="62" fill="#e8f0ec" font-size="20" font-weight="bold">ChatGPT</text>
+<text x="552" y="79" fill="#6b8a80" font-size="12">Desain</text>
+<rect x="552" y="90" width="224" height="4" rx="2" fill="#12302a"/>
+<rect x="552" y="90" width="160" height="4" rx="2" fill="#a78bfa"/>
+</svg> 
