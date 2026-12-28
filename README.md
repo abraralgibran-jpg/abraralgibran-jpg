@@ -31,6 +31,7 @@
 |---|---|---|
 | **AI Utama** | **Claude** | Andalan utama |
 | **AI Harian** | **Gemini** | Kebutuhan sehari-hari |
+| **AI analisis** | **grok** | analisis |
 | **AI Desain** | **ChatGPT** | Desain |
 
 ---
